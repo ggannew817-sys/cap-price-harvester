@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "source": "collected",
  "items": [
   {
@@ -56,37 +56,49 @@
    "url": "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=289967&type=HTML"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "region": "국내",
-   "title": "형사법학회 ‘죄형법정주의와 형사사법실무’ 동계학술대회 개최",
+   "title": "35년 만의 가사소송법 전부개정",
    "summary": "",
    "tag": [
     "법률",
     "판례"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230642"
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230680"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "region": "국내",
-   "title": "‘평양 무인기 작전’ 윤석열·김용현 항소심 징역 23년",
+   "title": "심상철(12기) 前 서울고법원장 모친상·심지섭(변시10회) 김·장 법률사무소 변호사 조모상",
    "summary": "",
    "tag": [
     "법률",
     "판례"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230644"
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230678"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "region": "국내",
-   "title": "상주지원, 조정위원들과 조정 제도 활성화 방안 논의…감사패 수여도",
+   "title": "[오늘의 법조] 2026년 12월 7일",
    "summary": "",
    "tag": [
     "법률",
     "판례"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230641"
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230653"
+  },
+  {
+   "date": "2026-12-03",
+   "region": "해외",
+   "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
+   "summary": "",
+   "tag": [
+    "EU-ETS",
+    "EUA",
+    "CBAM"
+   ],
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
   },
   {
    "date": "2026-11-20",
@@ -111,18 +123,6 @@
     "CBAM"
    ],
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2512"
-  },
-  {
-   "date": "2026-11-19",
-   "region": "해외",
-   "title": "Questions and answers on the outcomes of the 2026 EU-UK Summit",
-   "summary": "",
-   "tag": [
-    "EU-ETS",
-    "EUA",
-    "CBAM"
-   ],
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2511"
   }
  ]
 }
