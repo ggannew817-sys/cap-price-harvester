@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "collected",
  "items": [
   {
@@ -56,37 +56,49 @@
    "url": "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=289967&type=HTML"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "region": "국내",
-   "title": "與 “9일 曺 대법원장 탄핵소추안 발의”",
+   "title": "박한솔(변시10회) 변호사 친조모상",
    "summary": "",
    "tag": [
     "법률",
     "판례"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230808"
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230841"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "국내",
+   "title": "최왕현(광주전남지방법무사회) 법무사 모친상",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230840"
+  },
+  {
+   "date": "2026-12-09",
+   "region": "국내",
+   "title": "사단법인 정, 하남 ‘소망의 집’에 1000만 원 상당 후원",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230833"
   },
   {
    "date": "2026-12-08",
-   "region": "국내",
-   "title": "이진강 전 대한변협회장, ‘나의 별을 찾는 우주여행’ 북콘서트",
+   "region": "해외",
+   "title": "Daily News 08 / 12 / 2026",
    "summary": "",
    "tag": [
-    "법률",
-    "판례"
+    "EU-ETS",
+    "EUA",
+    "CBAM"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230756"
-  },
-  {
-   "date": "2026-12-08",
-   "region": "국내",
-   "title": "봉욱 전 민정수석, 《보이지 않는 것을 보는 힘》 출간",
-   "summary": "",
-   "tag": [
-    "법률",
-    "판례"
-   ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230816"
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2727"
   },
   {
    "date": "2026-12-03",
@@ -111,18 +123,6 @@
     "CBAM"
    ],
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2565"
-  },
-  {
-   "date": "2026-11-19",
-   "region": "해외",
-   "title": "Joint Statement of the European Union and the United Kingdom Summit, 20 November 2026",
-   "summary": "",
-   "tag": [
-    "EU-ETS",
-    "EUA",
-    "CBAM"
-   ],
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2512"
   }
  ]
 }
