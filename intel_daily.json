@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "source": "collected",
  "items": [
   {
@@ -56,37 +56,49 @@
    "url": "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=289967&type=HTML"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "region": "국내",
-   "title": "사법부 독립과 보완수사권 폐지에 따른 인권보호 쟁점 - 대한변협인권재단 학술대회 지정토론",
+   "title": "법무부, ‘제64회 법의 날’ 정부포상 후보자 공모",
    "summary": "",
    "tag": [
     "법률",
     "판례"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230985"
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231116"
+  },
+  {
+   "date": "2026-12-14",
+   "region": "국내",
+   "title": "엘박스, 금융감독원에 법률 AI 기능 제공",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231118"
+  },
+  {
+   "date": "2026-12-14",
+   "region": "국내",
+   "title": "검사가 확보한 자료도 증거로… 정성호 의원, 형소법 개정안 발의",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231120"
   },
   {
    "date": "2026-12-11",
-   "region": "국내",
-   "title": "검찰 보완수사권 폐지에 따른 국민의 인권보호 확보 방안",
+   "region": "해외",
+   "title": "Remarks by Commissioner Hoekstra at the ENVI Council press conference",
    "summary": "",
    "tag": [
-    "법률",
-    "판례"
+    "EU-ETS",
+    "EUA",
+    "CBAM"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230983"
-  },
-  {
-   "date": "2026-12-11",
-   "region": "국내",
-   "title": "법치국가와 사법권의 독립",
-   "summary": "",
-   "tag": [
-    "법률",
-    "판례"
-   ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230981"
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2819"
   },
   {
    "date": "2026-12-08",
@@ -111,18 +123,6 @@
     "CBAM"
    ],
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
-  },
-  {
-   "date": "2026-11-20",
-   "region": "해외",
-   "title": "Speech by Executive Vice-President Teresa Ribera at Trilateral Commission Europe “Building Economic and Hard Power in a Dangerous World”  The Energy Trilemma: Industrial Sovereignty",
-   "summary": "",
-   "tag": [
-    "EU-ETS",
-    "EUA",
-    "CBAM"
-   ],
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2565"
   }
  ]
 }
