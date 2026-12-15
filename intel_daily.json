@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "source": "collected",
  "items": [
   {
@@ -56,37 +56,49 @@
    "url": "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=289967&type=HTML"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "region": "국내",
-   "title": "법무부, ‘제64회 법의 날’ 정부포상 후보자 공모",
+   "title": "충북변회, 2026 법관평가 발표… 우수법관 13명 선정",
    "summary": "",
    "tag": [
     "법률",
     "판례"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231116"
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231155"
+  },
+  {
+   "date": "2026-12-15",
+   "region": "국내",
+   "title": "대전변회 “헌재, 대법원장 탄핵 신속·공정하게 심리해야”",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231212"
+  },
+  {
+   "date": "2026-12-15",
+   "region": "국내",
+   "title": "“AI 시대, 법제 간 경계 허물어야”… 방성현·윤주호 변호사 ‘제1회 정보통신 학술상’ 수상",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231184"
   },
   {
    "date": "2026-12-14",
-   "region": "국내",
-   "title": "엘박스, 금융감독원에 법률 AI 기능 제공",
+   "region": "해외",
+   "title": "Questions and answers on the Circular Economy Act",
    "summary": "",
    "tag": [
-    "법률",
-    "판례"
+    "EU-ETS",
+    "EUA",
+    "CBAM"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231118"
-  },
-  {
-   "date": "2026-12-14",
-   "region": "국내",
-   "title": "검사가 확보한 자료도 증거로… 정성호 의원, 형소법 개정안 발의",
-   "summary": "",
-   "tag": [
-    "법률",
-    "판례"
-   ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231120"
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2773"
   },
   {
    "date": "2026-12-11",
@@ -111,18 +123,6 @@
     "CBAM"
    ],
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2727"
-  },
-  {
-   "date": "2026-12-03",
-   "region": "해외",
-   "title": "Commission makes €5.2 billion of EU Emissions Trading revenues available for clean transition investments",
-   "summary": "",
-   "tag": [
-    "EU-ETS",
-    "EUA",
-    "CBAM"
-   ],
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668"
   }
  ]
 }
