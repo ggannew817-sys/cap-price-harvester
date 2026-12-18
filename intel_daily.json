@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "source": "collected",
  "items": [
   {
@@ -56,37 +56,61 @@
    "url": "https://www.law.go.kr/DRF/lawService.do?OC=test&target=law&MST=289967&type=HTML"
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "region": "국내",
-   "title": "【오늘의 국회일정】 2026년 12월 17일",
+   "title": "해사법원 “선박 가압류, 보증서로 해제할 수 있어야”",
    "summary": "",
    "tag": [
     "법률",
     "판례"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231258"
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231347"
+  },
+  {
+   "date": "2026-12-18",
+   "region": "국내",
+   "title": "【오늘의 국회일정】 2026년 12월 18일",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231332"
+  },
+  {
+   "date": "2026-12-18",
+   "region": "국내",
+   "title": "【오늘의 법조】 2026년 12월 18일",
+   "summary": "",
+   "tag": [
+    "법률",
+    "판례"
+   ],
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231313"
   },
   {
    "date": "2026-12-17",
-   "region": "국내",
-   "title": "【오늘의 법조】 2026년 12월 17일",
+   "region": "해외",
+   "title": "Daily News 17 / 12 / 2026",
    "summary": "",
    "tag": [
-    "법률",
-    "판례"
+    "EU-ETS",
+    "EUA",
+    "CBAM"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231254"
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873"
   },
   {
    "date": "2026-12-16",
-   "region": "국내",
-   "title": "‘이화영 등에 버거, 커피, 김밥, 빵 제공’이 박 검사 면직 사유",
+   "region": "해외",
+   "title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
    "summary": "",
    "tag": [
-    "법률",
-    "판례"
+    "EU-ETS",
+    "EUA",
+    "CBAM"
    ],
-   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231269"
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862"
   },
   {
    "date": "2026-12-16",
@@ -99,30 +123,6 @@
     "CBAM"
    ],
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853"
-  },
-  {
-   "date": "2026-12-15",
-   "region": "해외",
-   "title": "Commission approves plans worth over €2.6 billion to help cut energy and transport costs in Croatia and the Netherlands",
-   "summary": "",
-   "tag": [
-    "EU-ETS",
-    "EUA",
-    "CBAM"
-   ],
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2844"
-  },
-  {
-   "date": "2026-12-15",
-   "region": "해외",
-   "title": "Questions and answers on Social Climate Plans of Croatia and the Netherlands",
-   "summary": "",
-   "tag": [
-    "EU-ETS",
-    "EUA",
-    "CBAM"
-   ],
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2845"
   }
  ]
 }
